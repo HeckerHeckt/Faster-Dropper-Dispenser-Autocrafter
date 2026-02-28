@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "blockspeedmod",
+  "version": "${version}",
+  "name": "Block Speed Mod",
+  "description": "Changes the processing speed of Droppers, Dispensers and Autocrafters per world.",
+  "authors": ["Example"],
+  "contact": {},
+  "license": "MIT",
+
+  "environment": "*",
+
+  "entrypoints": {
+    "main": [
+      "com.example.blockspeedmod.BlockSpeedMod"
+    ]
+  },
+
+  "mixins": [
+    "blockspeedmod.mixins.json"
+  ],
+
+  "accessWidener": "blockspeedmod.accesswidener",
+
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": ">=1.21 <=1.21.11",
+    "java": ">=21"
+  }
+}
